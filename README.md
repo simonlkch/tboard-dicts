@@ -36,6 +36,7 @@ b	月|用|…
 
 ## 授權
 
-- `quick/quick.txt`：倉頡／速成碼來自 [Unicode Han Database (Unihan)](https://www.unicode.org/reports/tr38/)，
-  © Unicode, Inc.，[Unicode License v3](https://www.unicode.org/license.txt)；排序用嘅詞頻來自
-  [words.hk 粵典](https://words.hk/faiman/analysis/)（public domain，鳴謝）。詳見 [LICENCES.md](LICENCES.md)。
+- `quick/quick.txt`：由 [rime-cangjie](https://github.com/rime/rime-cangjie)（速成碼）同
+  [rime-essay](https://github.com/rime/rime-essay)（排序頻率）產生；倉頡字母系統本身來自
+  [Unicode Han Database (Unihan)](https://www.unicode.org/reports/tr38/)，© Unicode, Inc.，
+  [Unicode License v3](https://www.unicode.org/license.txt)。詳見 [LICENCES.md](LICENCES.md)。
